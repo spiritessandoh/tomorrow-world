@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CP District Youth Camp Registration 2025</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet"/>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #f2f7ff;
+      color: #333;
+    }
+    header {
+      background-color: #003366;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+    header p {
+      margin: 5px 0 0;
+      font-size: 16px;
+    }
+    form {
+      max-width: 700px;
+      margin: 40px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    section {
+      margin-bottom: 30px;
+    }
+    section h2 {
+      font-size: 18px;
+      margin-bottom: 15px;
+      border-left: 5px solid #003366;
+      padding-left: 10px;
+      color: #003366;
+    }
+    .form-group {
+      margin-bottom: 15px;
+    }
+    .form-group label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    .form-group input, .form-group select, .form-group textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+    .form-group textarea {
+      resize: vertical;
+    }
+    .form-group input[type="checkbox"] {
+      width: auto;
+      margin-right: 10px;
+    }
+    .submit-btn {
+      display: block;
+      width: 100%;
+      background: #003366;
+      color: white;
+      padding: 12px;
+      font-size: 16px;
+      font-weight: bold;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+    .submit-btn:hover {
+      background: #0055aa;
+    }
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 20px;
+      }
+      header p {
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>THE CHURCH OF PENTECOST – KASOA DISTRICT</h1>
+    <p><strong>YOUTH CAMP MEETING 2025</strong></p>
+    <p>Theme: <em>Unleashed to Live a Life Worthy of Your Calling</em></p>
+    <p>Duration: August 20 – 23, 2025 | Venue: Fredmerk School Complex</p>
+  </header>
+
+  <form action="https://formspree.io/f/xyzpdgbn" method="POST">
+
+    <!-- Personal Information -->
+    <section>
+      <h2>Personal Information</h2>
+
+      <div class="form-group">
+        <label>First Name *</label>
+        <input type="text" name="firstName" required />
+      </div>
+
+      <div class="form-group">
+        <label>Last Name *</label>
+        <input type="text" name="lastName" required />
+      </div>
+
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" name="email" />
+      </div>
+
+      <div class="form-group">
+        <label>Phone Number *</label>
+        <input type="tel" name="phoneNumber" required />
+      </div>
+
+      <div class="form-group">
+        <label>Age Group *</label>
+        <select name="ageGroup" required>
+          <option value="">Select your age group</option>
+          <option>Below 13</option>
+          <option>13 - 19</option>
+          <option>20 - 35</option>
+          <option>35 and above</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Local Assembly Name *</label>
+        <input type="text" name="localAssembly" required />
+      </div>
+    </section>
+
+    <!-- Emergency Contact -->
+    <section>
+      <h2>Emergency Contact</h2>
+
+      <div class="form-group">
+        <label>Emergency Contact Name *</label>
+        <input type="text" name="emergencyName" required />
+      </div>
+
+      <div class="form-group">
+        <label>Emergency Contact Phone *</label>
+        <input type="tel" name="emergencyPhone" required />
+      </div>
+    </section>
+
+    <!-- Additional Info -->
+    <section>
+      <h2>Additional Information</h2>
+
+      <div class="form-group">
+        <label>Volunteer Work Preference *</label>
+        <select name="volunteerWork" required>
+          <option value="">Select volunteer work preference</option>
+          <option>Prayer Team</option>
+          <option>Media</option>
+          <option>Ushering</option>
+          <option>Cleaning</option>
+          <option>Commandant</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Dietary Restrictions or Allergies</label>
+        <textarea name="dietaryRestrictions" rows="3" placeholder="Please list any dietary restrictions, allergies, or special meal requirements..."></textarea>
+      </div>
+
+      <div class="form-group">
+        <label>Medical Information</label>
+        <textarea name="medicalInfo" rows="3" placeholder="Please share any medical conditions or medications we should be aware of..."></textarea>
+      </div>
+
+      <div class="form-group">
+        <label><input type="checkbox" name="terms" required /> I agree to the terms and conditions and understand the camp policies *</label>
+      </div>
+    </section>
+
+    <button type="submit" class="submit-btn">Register Now</button>
+  </form>
+</body>
+</html>
